@@ -1,0 +1,48 @@
+.headfont {
+  font-family: "Playwrite CZ", cursive;
+  text-decoration: underline overline gray;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+.color {
+  background: linear-gradient(to top, #ff0000, yellow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+p::first-letter {
+  background: linear-gradient(to top, #ff0000, yellow);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+  font-size: 2em;
+}
+p{
+    text-transform: uppercase;
+    font-family: "Ponnala", system-ui;
+}
+span{
+    font-weight:bolder ;
+}
+.low{
+    text-transform: lowercase;
+
+}
+.weight{
+    font-weight: normal;
+}
+a:link{
+    color: green;
+    
+    
+}
+a:hover{
+    color: red;
+}
+a:visited{
+    color: black;
+}
+a:active{
+    color: rgb(59, 7, 99);
+}
